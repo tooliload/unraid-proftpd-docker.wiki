@@ -1,4 +1,5 @@
-`SET NAMES utf8;
+____
+SET NAMES utf8;
 SET time_zone = '+00:00';
 SET foreign_key_checks = 0;
 
@@ -35,4 +36,6 @@ CREATE TABLE `users` (
   `last_accessed` timestamp NULL DEFAULT NULL,
   UNIQUE KEY `userid` (`userid`),
   UNIQUE KEY `uid` (`uid`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;`
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+____
